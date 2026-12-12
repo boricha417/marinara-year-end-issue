@@ -1,4 +1,4 @@
-/* 마리나라 연말호 0.6.8 */
+/* 마리나라 연말호 0.6.9 */
 (() => {
 "use strict";
 const Compute = (() => {
@@ -1379,7 +1379,7 @@ function pageStart(state) {
   const note = !state.detailReady
     ? "지금은 가볍게 읽어요. 통계 숫자만 받아서 폰에서도 금방 끝나요. 자세히 읽기는 다음 판에서 열려요."
     : state.detail
-      ? `시간대 막대·모델·페르소나·NG 기록까지 세요. 메시지를 전부 읽어서 ${state.detailMB ? `약 ${num(state.detailMB)}MB, ` : "오래 걸려요. "}PC에서 하는 걸 추천해요.`
+      ? `시간대 막대·모델·페르소나·NG 기록까지 세요. 메시지를 전부 읽어서 ${state.detailMB ? `약 ${num(state.detailMB)}MB를 받아요.` : "오래 걸려요."}`
       : "지금은 가볍게 읽어요. 통계 숫자만 받아서 폰에서도 금방 끝나요.";
   return root(
     `<div style="display:flex;align-items:center;justify-content:space-between;height:44px">${BRAND()}${CLOSE()}</div>
