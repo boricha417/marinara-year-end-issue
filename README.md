@@ -4,9 +4,9 @@
 누구와 가장 많이 이야기했는지, 글을 얼마나 썼는지, 어느 시간대에 주로 찾아왔는지를 13장짜리 연말호로 넘겨 볼 수 있어요.
 
 <p>
-  <img src="README_P01.png" width="32%" alt="표지">
-  <img src="README_P11.png" width="32%" alt="올해의 인물">
-  <img src="README_P13.png" width="32%" alt="한 장 요약">
+  <img src="images/README_P01.png" width="32%" alt="표지">
+  <img src="images/README_P11.png" width="32%" alt="올해의 인물">
+  <img src="images/README_P13.png" width="32%" alt="한 장 요약">
 </p>
 
 - 대화 데이터는 **읽기만** 해요. 고치거나 지우지 않아요.
