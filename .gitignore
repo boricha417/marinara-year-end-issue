@@ -1,0 +1,7 @@
+# 공개하는 것만 올린다: 배포 폴더, 설치용 zip, README와 그 그림
+/*
+!/.gitignore
+!/README.md
+!/README_P*.png
+!/marinara-year-end-issue-*.zip
+!/배포/
