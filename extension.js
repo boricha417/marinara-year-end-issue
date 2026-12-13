@@ -1,4 +1,4 @@
-/* 마리나라 연말호 0.6.9 */
+/* 마리나라 연말호 0.6.10 */
 (() => {
 "use strict";
 const Compute = (() => {
@@ -1929,7 +1929,7 @@ function pageTeaser(issue, ctx) {
   <span style="align-self:flex-start;background:#F7F4EC;color:#1C1B18;padding:3px 8px;font-size:11px;font-weight:700;letter-spacing:0.1em">다음 페이지 예고</span>
   <div style="display:flex;gap:28px;align-items:flex-end">
     <div style="display:flex;flex-direction:column;gap:2px"><span style="${FH};font-weight:800;font-size:64px;line-height:1">${num(t.characters)}</span><span style="font-size:12px;color:#B9B2A4">만난 캐릭터</span></div>
-    <div style="display:flex;flex-direction:column;gap:2px"><span style="${FH};font-weight:800;font-size:64px;line-height:1;color:#8E887C">${num(t.over50)}</span><span style="font-size:12px;color:#B9B2A4">메시지 50개 넘게 나눈 캐릭터</span></div>
+    <div style="display:flex;flex-direction:column;gap:2px"><span style="${FH};font-weight:800;font-size:64px;line-height:1;color:#8E887C">${num(t.over50)}</span><span style="font-size:12px;color:#B9B2A4">50개 넘게 답해 준 캐릭터</span></div>
   </div>
   <p style="margin:0;font-size:15px;line-height:1.65;color:#D9D3C7">올해 <b style="color:#F7F4EC">${num(t.over50)}명</b>과 메시지를 50개 넘게 나눴어요. 그중 <b style="color:#F7F4EC">한 캐릭터</b>와 나눈 대화가 전체의 <b style="color:#F08A73">${t.topShare}%</b>였어요.</p>
   <div style="display:flex;height:48px;border-radius:999px;overflow:hidden">
@@ -1971,7 +1971,7 @@ function pagePerson(issue, ctx) {
 </div>
 <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:14px;border-top:1px solid #1C1B18;border-bottom:1px solid #1C1B18">
   ${stat("전체 대화 중", p.share, "%", "10px 0", true)}
-  ${stat("나눈 메시지", num(p.messages), "개", "10px 0 10px 12px", true)}
+  ${stat("받은 메시지", num(p.messages), "개", "10px 0 10px 12px", true)}
   ${stat("만난 지", num(p.daysSinceFirst), "일", "10px 0 10px 12px", false)}
 </div>
 <button data-noshot="1" data-act="open-chat" data-arg="${esc(p.lastRoomId)}" style="margin-top:14px;height:48px;border:0;border-radius:4px;background:#1C1B18;color:#F7F4EC;${FH};font-weight:600;font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px">다시 만나러 가기${ARROW("#F7F4EC")}</button>
@@ -2004,7 +2004,7 @@ ${heading("#F4D8CC", "단골 명단", `올해의 단골<br>TOP ${list.length}`, 
   </div>
 </div>
 <div style="display:flex;flex-direction:column;margin-top:6px">${rows}</div>
-<p style="margin:8px 0 0;font-size:11px;color:#5E5A52">메시지 수 기준 · 가져온 대화 제외</p>
+<p style="margin:8px 0 0;font-size:11px;color:#5E5A52">캐릭터가 보낸 메시지 기준 · 가져온 대화 제외</p>
 ${footer(ctx)}`,
   );
 }
@@ -2113,7 +2113,7 @@ function sheetSave(issue, ui) {
 function sheetColophon(issue) {
   const zone = issue.tz === "Asia/Seoul" ? "한국 시간" : `${issue.tz || "이 기기"} 시간`;
   const rows = [
-    ["메시지", "지금 보이는 메시지를 세요. 숨긴 메시지는 넣고, 시스템 메시지는 빼요."],
+    ["메시지", "지금 보이는 메시지를 세요. 숨긴 메시지는 넣고, 시스템 메시지는 빼요. 캐릭터 순위는 그 캐릭터가 보낸 메시지로 매겨요."],
     ["날짜", `${zone} 자정 기준이에요. 다른 곳에서 가져온 메시지는 세지 않고 「이사 온 이야기」에만 실어요.`],
     [
       "함께한 시간",

@@ -3,7 +3,7 @@
   "version": 1,
   "config": {
     "name": "마리나라 연말호",
-    "version": "0.6.9",
+    "version": "0.6.10",
     "description": "올해 마리나라에서 나눈 대화를 잡지 한 권으로 엮어 보여 줘요. 데이터는 읽기만 하고, 만든 호는 이 확장의 저장소에만 남겨요. 엔진 2.5.0 이상",
     "enabled": true,
     "cssPath": "extension.css",
